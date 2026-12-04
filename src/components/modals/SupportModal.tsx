@@ -62,17 +62,17 @@ export function SupportModal({ isOpen, initialTopic, onClose }: SupportModalProp
       onClose={onClose}
       maxWidthClass="max-w-lg"
     >
-      <div className="p-6 sm:p-8">
+      <div className="p-5 sm:p-8">
         <span className="inline-flex items-center rounded-full bg-safen-mint px-3 py-1 text-[11px] font-bold tracking-wider text-safen-forestDeep">
           SAFEN CARE &amp; PARTNERSHIPS
         </span>
         <h2
           id="support-modal-title"
-          className="mt-3 font-display text-2xl font-extrabold text-safen-ink"
+          className="mt-2.5 font-display text-xl font-extrabold text-safen-ink sm:mt-3 sm:text-2xl"
         >
           Talk to Our Team
         </h2>
-        <p className="mt-1.5 text-sm text-safen-muted">
+        <p className="mt-1 text-xs text-safen-muted sm:mt-1.5 sm:text-sm">
           Share feedback, ask a question, or discuss partnering with SAFEN.
         </p>
 
@@ -155,7 +155,7 @@ export function SupportModal({ isOpen, initialTopic, onClose }: SupportModalProp
               <div
                 role="tablist"
                 aria-labelledby="support-topic-label"
-                className="grid grid-cols-1 gap-2 sm:grid-cols-3"
+                className="flex flex-wrap gap-1.5 sm:grid sm:grid-cols-3 sm:gap-2"
               >
                 {TOPICS.map((topic, index) => {
                   const active = values.topic === topic.value;
@@ -237,7 +237,7 @@ export function SupportModal({ isOpen, initialTopic, onClose }: SupportModalProp
               </div>
               <textarea
                 id="support-message"
-                rows={4}
+                rows={3}
                 required
                 maxLength={MAX_MESSAGE_LENGTH}
                 value={values.message}

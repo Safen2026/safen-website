@@ -30,7 +30,7 @@ export function ModalShell({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-end justify-center bg-black/60 p-0 backdrop-blur-sm sm:items-center sm:p-4"
       onClick={(event) => {
         if (event.target === event.currentTarget) onClose();
       }}
@@ -41,7 +41,7 @@ export function ModalShell({
         aria-modal="true"
         aria-labelledby={titleId}
         tabIndex={-1}
-        className={`relative w-full ${maxWidthClass} rounded-3xl border border-safen-border bg-white shadow-2xl outline-none`}
+        className={`relative max-h-[92dvh] w-full overflow-y-auto ${maxWidthClass} rounded-t-3xl border border-safen-border bg-white shadow-2xl outline-none sm:rounded-3xl`}
       >
         <button
           type="button"
