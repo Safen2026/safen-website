@@ -32,7 +32,7 @@ const PanicButtonShowcase = memo(function PanicButtonShowcase() {
     <div
       role="img"
       aria-label="Concept render of the compact wearable SAFEN Panic Button"
-      className="group relative mx-auto flex aspect-square w-full max-w-[360px] items-center justify-center overflow-hidden rounded-3xl border border-white/15 bg-gradient-to-br from-[#0B361F] via-[#072414] to-[#04150C] p-8 shadow-phone"
+      className="group relative mx-auto flex aspect-square w-full max-w-[280px] items-center justify-center overflow-hidden rounded-3xl border border-white/15 bg-gradient-to-br from-[#0B361F] via-[#072414] to-[#04150C] p-6 shadow-phone sm:max-w-[360px] sm:p-8"
     >
       <div
         aria-hidden="true"

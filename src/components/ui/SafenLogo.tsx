@@ -49,7 +49,7 @@ export const SafenLogo = memo(function SafenLogo({
           {siteConfig.brandName}
         </span>
         {showTagline && (
-          <span className="mt-0.5 text-[10px] font-medium tracking-wide text-safen-mint/90">
+          <span className="mt-0.5 hidden text-[10px] font-medium tracking-wide text-safen-mint/90 sm:block">
             {siteConfig.tagline}
           </span>
         )}

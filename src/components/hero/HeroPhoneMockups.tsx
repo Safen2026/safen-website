@@ -77,7 +77,7 @@ export const HeroPhoneMockups = memo(function HeroPhoneMockups() {
       {/* Primary Phone: SAFEN Home Screen */}
       <div
         aria-hidden="true"
-        className="relative z-10 w-[244px] rounded-[2.2rem] border-[5px] border-[#132C1E] bg-[#F2F4F8] p-2.5 text-safen-ink shadow-phone transition-transform duration-500 hover:-translate-y-1.5 sm:w-[270px]"
+        className="relative z-10 w-[196px] rounded-[1.85rem] border-[4px] border-[#132C1E] bg-[#F2F4F8] p-2 text-safen-ink shadow-phone transition-transform duration-500 hover:-translate-y-1.5 sm:w-[270px] sm:rounded-[2.2rem] sm:border-[5px] sm:p-2.5"
       >
         {/* Top status notch */}
         <div className="mb-2 flex items-center justify-between px-2 pt-0.5 text-[10px] font-semibold text-slate-600">
@@ -218,7 +218,7 @@ export const HeroPhoneMockups = memo(function HeroPhoneMockups() {
       {/* Secondary Phone: Safety Updates Feed */}
       <div
         aria-hidden="true"
-        className="relative z-0 -ml-6 mt-10 w-[166px] rounded-[1.8rem] border-[4px] border-[#132C1E] bg-[#F2F4F8] p-2.5 text-safen-ink shadow-phone transition-transform duration-500 hover:-translate-y-1 sm:w-[186px]"
+        className="relative z-0 -ml-5 mt-8 w-[142px] rounded-[1.5rem] border-[3.5px] border-[#132C1E] bg-[#F2F4F8] p-2 text-safen-ink shadow-phone transition-transform duration-500 hover:-translate-y-1 sm:-ml-6 sm:mt-10 sm:w-[186px] sm:rounded-[1.8rem] sm:border-[4px] sm:p-2.5"
       >
         <div className="mb-2 flex items-center justify-between px-1">
           <p className="font-display text-[10px] font-bold text-safen-ink">Updates &amp; Alerts</p>

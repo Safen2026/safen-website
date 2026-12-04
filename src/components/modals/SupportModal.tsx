@@ -155,7 +155,7 @@ export function SupportModal({ isOpen, initialTopic, onClose }: SupportModalProp
               <div
                 role="tablist"
                 aria-labelledby="support-topic-label"
-                className="grid grid-cols-3 gap-2"
+                className="grid grid-cols-1 gap-2 sm:grid-cols-3"
               >
                 {TOPICS.map((topic, index) => {
                   const active = values.topic === topic.value;
