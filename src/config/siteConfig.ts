@@ -24,6 +24,7 @@ export const siteConfig = {
   // Brand mark & optional custom screenshot overrides inside /public
   media: {
     brandLogo: '/logo-tight.png',
+    heroBackground: '/hero-bg.jpg',
     heroPrimaryScreen: '',
     heroSecondaryScreen: '',
     panicButtonImage: '',

@@ -1,4 +1,5 @@
 import { memo } from 'react';
+import { siteConfig } from '../../config/siteConfig';
 import { HERO_CONTENT } from '../../data/landingData';
 import { WaitlistButton } from '../ui/WaitlistButton';
 import { HeroPhoneMockups } from './HeroPhoneMockups';
@@ -9,13 +10,32 @@ export const HeroSection = memo(function HeroSection() {
       aria-labelledby="hero-heading"
       className="relative overflow-hidden bg-safen-forest text-white"
     >
+      {/* Full-bleed hero background image: crisp 16:9 framing on mobile, edge-to-edge on desktop */}
+      {siteConfig.media.heroBackground && (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 top-0 h-80 select-none sm:h-[28rem] lg:inset-0 lg:h-full"
+        >
+          <img
+            src={siteConfig.media.heroBackground}
+            alt=""
+            decoding="async"
+            fetchPriority="high"
+            className="h-full w-full object-cover object-[center_12%]"
+          />
+          {/* Smooth scrims: blend bottom into bg-safen-forest on mobile, and left copy area on desktop */}
+          <div className="absolute inset-0 bg-gradient-to-b from-safen-forestDeep/75 via-safen-forest/50 to-safen-forest lg:bg-gradient-to-r lg:from-safen-forestDeep/90 lg:via-safen-forest/60 lg:to-safen-forest/20" />
+          <div className="absolute inset-0 bg-gradient-to-t from-safen-forest via-transparent to-transparent lg:from-safen-forest/30" />
+        </div>
+      )}
+
       {/* Subtle layered radial highlights for visual depth */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 left-1/3 h-96 w-96 rounded-full bg-emerald-400/10 blur-3xl"
+        className="pointer-events-none absolute -top-24 left-1/3 h-96 w-96 rounded-full bg-emerald-400/15 blur-3xl"
       />
 
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-12 lg:gap-10 lg:px-8 lg:py-24">
+      <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-12 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-12 lg:gap-10 lg:px-8 lg:py-24">
         {/* Left copy block */}
         <div className="animate-fade-up lg:col-span-6">
           {/* High-contrast mint pill badge */}
