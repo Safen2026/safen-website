@@ -14,8 +14,8 @@ export const siteConfig = {
   hardwareWaitlistUrl: WAITLIST_URL,
 
   // Support & partnership email (used for mailto fallback and display)
-  supportEmail: 'ajibaveday@gmail.com',
-  partnersEmail: 'ajibaveday@gmail.com',
+  supportEmail: 'Safentechnologies94@gmail.com',
+  partnersEmail: 'Safentechnologies94@gmail.com',
 
   // Optional endpoint (e.g., Formspree / public Supabase Edge Function) to POST support & feedback directly.
   // Leave empty to use instant mailto + copy-to-clipboard fallback flow.
@@ -25,6 +25,7 @@ export const siteConfig = {
   media: {
     brandLogo: '/logo-tight.png',
     heroBackground: '/hero-bg.jpg',
+    heroBackgroundMobile: '/hero-bg-mobile.jpg',
     heroPrimaryScreen: '',
     heroSecondaryScreen: '',
     panicButtonImage: '',

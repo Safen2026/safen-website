@@ -10,21 +10,26 @@ export const HeroSection = memo(function HeroSection() {
       aria-labelledby="hero-heading"
       className="relative overflow-hidden bg-safen-forest text-white"
     >
-      {/* Full-bleed hero background image: crisp 16:9 framing on mobile, edge-to-edge on desktop */}
+      {/* Full-bleed hero background image: dedicated portrait framing on mobile, widescreen on desktop */}
       {siteConfig.media.heroBackground && (
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 top-0 h-80 select-none sm:h-[28rem] lg:inset-0 lg:h-full"
+          className="pointer-events-none absolute inset-x-0 top-0 aspect-[9/10] w-full select-none lg:inset-0 lg:aspect-auto lg:h-full"
         >
-          <img
-            src={siteConfig.media.heroBackground}
-            alt=""
-            decoding="async"
-            fetchPriority="high"
-            className="h-full w-full object-cover object-[center_12%]"
-          />
+          <picture className="block h-full w-full">
+            {siteConfig.media.heroBackgroundMobile && (
+              <source media="(max-width: 1023px)" srcSet={siteConfig.media.heroBackgroundMobile} />
+            )}
+            <img
+              src={siteConfig.media.heroBackground}
+              alt=""
+              decoding="async"
+              fetchPriority="high"
+              className="h-full w-full object-cover object-top lg:object-[center_12%]"
+            />
+          </picture>
           {/* Smooth scrims: blend bottom into bg-safen-forest on mobile, and left copy area on desktop */}
-          <div className="absolute inset-0 bg-gradient-to-b from-safen-forestDeep/75 via-safen-forest/50 to-safen-forest lg:bg-gradient-to-r lg:from-safen-forestDeep/90 lg:via-safen-forest/60 lg:to-safen-forest/20" />
+          <div className="absolute inset-0 bg-gradient-to-b from-safen-forestDeep/70 via-safen-forest/45 to-safen-forest lg:bg-gradient-to-r lg:from-safen-forestDeep/90 lg:via-safen-forest/60 lg:to-safen-forest/20" />
           <div className="absolute inset-0 bg-gradient-to-t from-safen-forest via-transparent to-transparent lg:from-safen-forest/30" />
         </div>
       )}
