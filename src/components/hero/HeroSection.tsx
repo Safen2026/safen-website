@@ -10,11 +10,11 @@ export const HeroSection = memo(function HeroSection() {
       aria-labelledby="hero-heading"
       className="relative overflow-hidden bg-safen-forest text-white"
     >
-      {/* Full-bleed hero background image: dedicated portrait framing on mobile, widescreen on desktop */}
+      {/* Full-bleed hero background image: dedicated portrait on mobile, widescreen on desktop */}
       {siteConfig.media.heroBackground && (
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 top-0 aspect-[9/10] w-full select-none lg:inset-0 lg:aspect-auto lg:h-full"
+          className="pointer-events-none absolute inset-0 select-none"
         >
           <picture className="block h-full w-full">
             {siteConfig.media.heroBackgroundMobile && (
@@ -23,14 +23,15 @@ export const HeroSection = memo(function HeroSection() {
             <img
               src={siteConfig.media.heroBackground}
               alt=""
+              loading="eager"
               decoding="async"
               fetchPriority="high"
               className="h-full w-full object-cover object-top lg:object-[center_12%]"
             />
           </picture>
-          {/* Smooth scrims: blend bottom into bg-safen-forest on mobile, and left copy area on desktop */}
-          <div className="absolute inset-0 bg-gradient-to-b from-safen-forestDeep/70 via-safen-forest/45 to-safen-forest lg:bg-gradient-to-r lg:from-safen-forestDeep/90 lg:via-safen-forest/60 lg:to-safen-forest/20" />
-          <div className="absolute inset-0 bg-gradient-to-t from-safen-forest via-transparent to-transparent lg:from-safen-forest/30" />
+          {/* Smooth scrims: keep text accessible while showing the full background across the green section */}
+          <div className="absolute inset-0 bg-gradient-to-b from-safen-forestDeep/80 via-safen-forest/55 to-safen-forestDeep/75 lg:bg-gradient-to-r lg:from-safen-forestDeep/90 lg:via-safen-forest/60 lg:to-safen-forest/20" />
+          <div className="absolute inset-0 bg-gradient-to-t from-safen-forest/50 via-transparent to-transparent lg:from-safen-forest/30" />
         </div>
       )}
 
@@ -40,7 +41,7 @@ export const HeroSection = memo(function HeroSection() {
         className="pointer-events-none absolute -top-24 left-1/3 h-96 w-96 rounded-full bg-emerald-400/15 blur-3xl"
       />
 
-      <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-12 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-12 lg:gap-10 lg:px-8 lg:py-24">
+      <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-8 px-4 py-10 sm:px-6 sm:py-16 lg:grid-cols-12 lg:gap-10 lg:px-8 lg:py-24">
         {/* Left copy block */}
         <div className="animate-fade-up lg:col-span-6">
           {/* High-contrast mint pill badge */}
@@ -75,8 +76,11 @@ export const HeroSection = memo(function HeroSection() {
           </div>
         </div>
 
-        {/* Right visual mockups */}
-        <div className="animate-fade-up lg:col-span-6" style={{ animationDelay: '120ms' }}>
+        {/* Right visual mockups (compact on mobile so full background fits cleanly) */}
+        <div
+          className="animate-fade-up -mb-14 origin-top scale-[0.84] sm:-mb-6 sm:scale-95 lg:col-span-6 lg:mb-0 lg:scale-100"
+          style={{ animationDelay: '120ms' }}
+        >
           <HeroPhoneMockups />
         </div>
       </div>

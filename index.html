@@ -55,7 +55,9 @@
     <link rel="icon" type="image/png" href="/tab-icon.png" />
     <link rel="apple-touch-icon" href="/tab-icon.png" />
 
-    <!-- Performance: Preconnect & Font Loading -->
+    <!-- Performance: Preload hero background & preconnect fonts -->
+    <link rel="preload" as="image" href="/hero-bg-mobile.jpg" media="(max-width: 1023px)" />
+    <link rel="preload" as="image" href="/hero-bg.jpg" media="(min-width: 1024px)" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
